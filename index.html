@@ -51,5 +51,4 @@ try{
   };
   $('logout').onclick=async()=>{const {error}=await client.auth.signOut({scope:'local'});if(error)notice.textContent=error.message;else await openWorkspace(null)};
 }catch{notice.textContent='Could not connect. Reload to try again.'}
-</script></html>:'')+r[k],d);window.print();d.remove()}$('month').onchange=draw;$('allMonths').onclick=()=>{$('month').value='';draw()};$('search').oninput=()=>{let values=Object.fromEntries(new FormData($('form')));draw();for(let e of $('form').elements)if(e.name in values)e.value=values[e.name]};draw();
 </script></html>
